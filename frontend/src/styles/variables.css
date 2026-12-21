@@ -1,0 +1,48 @@
+:root {
+  --font-body: 'DM Sans', 'Segoe UI', sans-serif;
+  --font-heading: 'DM Serif Display', Georgia, serif;
+
+  --color-primary: #177245;
+  --color-primary-dark: #0f5132;
+  --color-primary-deep: #092f22;
+  --color-primary-soft: #e1f3e9;
+  --color-accent: #ef8354;
+  --color-accent-soft: #fff0e9;
+  --color-secondary: #ffffff;
+  --color-bg: #f5f7f4;
+  --color-surface: #ffffff;
+  --color-surface-tint: #f9fbf8;
+  --color-surface-strong: #edf1ed;
+  --color-text: #14231b;
+  --color-muted: #637168;
+  --color-border: #dde5df;
+  --color-success: #16834f;
+  --color-danger: #c23d4b;
+  --color-warning: #b86f13;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 18px;
+
+  --shadow-sm: 0 1px 2px rgba(10, 35, 24, 0.05), 0 7px 18px rgba(10, 35, 24, 0.06);
+  --shadow-md: 0 18px 45px rgba(10, 35, 24, 0.11);
+  --shadow-lg: 0 28px 70px rgba(10, 35, 24, 0.16);
+  --shadow-glow: 0 0 0 1px rgba(23, 114, 69, 0.08), 0 18px 44px rgba(23, 114, 69, 0.14);
+  --focus-ring: 0 0 0 3px rgba(23, 114, 69, 0.2);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  --container: 1180px;
+  --header-height: 72px;
+  --transition-fast: 160ms ease;
+  --transition-base: 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --z-header: 40;
+  --z-overlay: 100;
+}
