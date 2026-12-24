@@ -1,4 +1,4 @@
-# Foodie Hub
+# Foodie Hub 
 
 Foodie Hub is a food-delivery application with a React/Vite frontend, an Express/MongoDB API, and a separate experimental Python integration module.
 
@@ -15,7 +15,7 @@ Foodie Hub is a food-delivery application with a React/Vite frontend, an Express
 - Cloudinary account for image uploads
 - Groq API key for customer-support conversations
 
-## Local setup
+### Local setup
 
 1. If `backend/.env` does not exist, copy `backend/.env.example` to it; otherwise preserve existing values and add only missing configuration. Set the required MongoDB, JWT, Cloudinary, and port values.
 2. If `integration-module/.env` does not exist, copy `integration-module/.env.example` to it; otherwise preserve existing values, including `GROQ_API_KEY`. Never put the Groq API key in the Node or frontend environment.
