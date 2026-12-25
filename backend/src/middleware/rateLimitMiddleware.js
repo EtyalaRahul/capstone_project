@@ -8,6 +8,8 @@ const createRateLimiter = ({ windowMs, max, message }) => {
     const key = req.ip
     let entry = requestsByIp.get(key)
 
+    // rate limiting code
+
     if (!entry || entry.resetAt <= now) {
       if (requestsByIp.size >= 10000) {
         for (const [ip, value] of requestsByIp) {
