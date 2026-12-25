@@ -1,6 +1,6 @@
 import { Outlet } from 'react-router-dom'
 
-//RestaurantLayout
+//Restaurant Layout
 function RestaurantLayout() {
   return (
     <section className="role-layout">
